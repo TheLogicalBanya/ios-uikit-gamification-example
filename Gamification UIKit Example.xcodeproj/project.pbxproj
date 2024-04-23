@@ -3,16 +3,20 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 56;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		FE0D12622BD7741F00F4FC08 /* Gamification in Frameworks */ = {isa = PBXBuildFile; productRef = FE0D12612BD7741F00F4FC08 /* Gamification */; };
+		FE0D12652BD7747800F4FC08 /* Gamification in Frameworks */ = {isa = PBXBuildFile; productRef = FE0D12642BD7747800F4FC08 /* Gamification */; };
+		FE40ECE32BD77F5800572F49 /* Gamification in Frameworks */ = {isa = PBXBuildFile; productRef = FE40ECE22BD77F5800572F49 /* Gamification */; };
 		FED3BF092B870CAB00C3CCC5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED3BF082B870CAB00C3CCC5 /* AppDelegate.swift */; };
 		FED3BF0B2B870CAB00C3CCC5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED3BF0A2B870CAB00C3CCC5 /* SceneDelegate.swift */; };
 		FED3BF0D2B870CAB00C3CCC5 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FED3BF0C2B870CAB00C3CCC5 /* ViewController.swift */; };
 		FED3BF102B870CAB00C3CCC5 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FED3BF0E2B870CAB00C3CCC5 /* Main.storyboard */; };
 		FED3BF122B870CAC00C3CCC5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FED3BF112B870CAC00C3CCC5 /* Assets.xcassets */; };
 		FED3BF152B870CAC00C3CCC5 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FED3BF132B870CAC00C3CCC5 /* LaunchScreen.storyboard */; };
+		FEFB0FDE2BD7778200D95099 /* Gamification in Frameworks */ = {isa = PBXBuildFile; productRef = FEFB0FDD2BD7778200D95099 /* Gamification */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +35,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FE0D12622BD7741F00F4FC08 /* Gamification in Frameworks */,
+				FE0D12652BD7747800F4FC08 /* Gamification in Frameworks */,
+				FEFB0FDE2BD7778200D95099 /* Gamification in Frameworks */,
+				FE40ECE32BD77F5800572F49 /* Gamification in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +91,12 @@
 			dependencies = (
 			);
 			name = "Gamification UIKit Example";
+			packageProductDependencies = (
+				FE0D12612BD7741F00F4FC08 /* Gamification */,
+				FE0D12642BD7747800F4FC08 /* Gamification */,
+				FEFB0FDD2BD7778200D95099 /* Gamification */,
+				FE40ECE22BD77F5800572F49 /* Gamification */,
+			);
 			productName = "Gamification UIKit Example";
 			productReference = FED3BF052B870CAB00C3CCC5 /* Gamification UIKit Example.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +125,9 @@
 				Base,
 			);
 			mainGroup = FED3BEFC2B870CAB00C3CCC5;
+			packageReferences = (
+				FE40ECE12BD77F5800572F49 /* XCLocalSwiftPackageReference "../../Gamification Library/Gamification" */,
+			);
 			productRefGroup = FED3BF062B870CAB00C3CCC5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -291,21 +308,23 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = UTXHA6LD6B;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = AJ25YCU582;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Gamification UIKit Example/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Gamification;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.avidrush94.Gamification-UIKit-Example";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thelogicalbaniya.gamification.example.uikit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -319,21 +338,23 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = UTXHA6LD6B;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_TEAM = AJ25YCU582;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Gamification UIKit Example/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Gamification;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.avidrush94.Gamification-UIKit-Example";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.thelogicalbaniya.gamification.example.uikit;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -363,6 +384,32 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		FE40ECE12BD77F5800572F49 /* XCLocalSwiftPackageReference "../../Gamification Library/Gamification" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Gamification Library/Gamification";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FE0D12612BD7741F00F4FC08 /* Gamification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Gamification;
+		};
+		FE0D12642BD7747800F4FC08 /* Gamification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Gamification;
+		};
+		FE40ECE22BD77F5800572F49 /* Gamification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Gamification;
+		};
+		FEFB0FDD2BD7778200D95099 /* Gamification */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = Gamification;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FED3BEFD2B870CAB00C3CCC5 /* Project object */;
 }
